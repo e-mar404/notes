@@ -1,0 +1,9 @@
+{
+  "showRibbon": true,
+  "textFontFamily": "JetBrainsMono Nerd Font",
+  "cssTheme": "Catppuccin",
+  "interfaceFontFamily": "JetBrainsMono Nerd Font",
+  "monospaceFontFamily": "JetBrainsMono Nerd Font",
+  "baseFontSizeAction": true,
+  "nativeMenus": true
+}

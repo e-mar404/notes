@@ -1,0 +1,4 @@
+{
+  "folder": "/000 - daily-notes",
+  "template": "999 - templates/{{date}}.md"
+}
