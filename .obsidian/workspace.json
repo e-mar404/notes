@@ -30,8 +30,57 @@
               "icon": "lucide-file",
               "title": "2026-12-15"
             }
+          },
+          {
+            "id": "8455195299c5958a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-daily-notes/2026-12-16.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-16"
+            }
+          },
+          {
+            "id": "03611f5daac37c8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-daily-notes/2026-12-16.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-16"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -198,17 +247,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "2c82a8bb05f09b8e",
+  "active": "03611f5daac37c8e",
   "lastOpenFiles": [
+    "30-hjkl/data structures for text editors.md",
+    "Untitled.md",
+    "30-hjkl",
+    "00-daily-notes/2026-12-16.md",
+    "00-daily-notes/2026-12-15.md",
     "90-scratch",
     "20-certifications",
     "10-projects",
     "000 - daily-notes/2026-12-15.md~",
-    "00-daily-notes/2026-12-15.md",
     "Untitled.canvas",
     "20-certifications/aws-saa/cloudwatch-logs.md",
     "Untitled.base",
-    "Untitled.md",
     "99-templates/{{date}}.md",
     "00-daily-notes",
     "99-templates"
